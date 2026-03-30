@@ -1,4 +1,4 @@
-# Prismatic Self Project: 16-Fold VaultNode Index
+# Prismatic Self Project: 16-Fold VaultNode Index 
 
 ## LLM Traversal Guide
 
